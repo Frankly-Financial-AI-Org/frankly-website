@@ -16,34 +16,35 @@
 
 <title>Get Your Free Quote — Frankly Financial</title>
 <meta name="description" content="No guessing. No vague estimates. Answer a few questions and we'll follow up within 1 business day with a number that makes sense for your business.">
-<link rel="icon" type="image/x-icon" href="/images/favicon.ico?v=3">
-<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png?v=3">
-<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png?v=3">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="/images/favicon.ico?v=4">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png?v=4">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg?v=4">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png?v=4">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg:#FAFAF8; --bg-warm:#F5F1EC; --bg-card:#FFFFFF;
-  --gold:#C08B2D; --gold-light:#D4A543; --gold-muted:rgba(192,139,45,0.1); --gold-glow:rgba(192,139,45,0.15);
+  --bg:#F4EFE5; --bg-warm:#FAF6EE; --bg-card:#FFFFFF;
+  --gold:#B85C38; --gold-light:#C97A55; --gold-muted:rgba(184,92,56,0.1); --gold-glow:rgba(184,92,56,0.15); /* current brand: terracotta accent (var names kept) */
   --green:#1A8754; --green-bg:#E8F5EC;
-  --text:#111111; --text-2:#555555; --text-3:#999999;
-  --border:#E8E4DE; --border-hover:#D4CFC7;
+  --text:#131311; --text-2:#6B665A; --text-3:#A89674;
+  --border:#E3DACB; --border-hover:#D9CFBC;
   --radius:20px; --radius-sm:12px;
   --shadow:0 1px 3px rgba(0,0,0,0.04),0 8px 24px rgba(0,0,0,0.04);
   --shadow-lg:0 4px 12px rgba(0,0,0,0.04),0 24px 64px rgba(0,0,0,0.08);
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:'Outfit',sans-serif;font-size:15px;line-height:1.6;min-height:100vh;-webkit-font-smoothing:antialiased}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-size:15px;line-height:1.6;min-height:100vh;-webkit-font-smoothing:antialiased}
 .italic{font-family:'Instrument Serif',serif;font-style:italic;color:var(--gold);font-weight:400}
 
 /* Nav — matches main site */
-nav{position:fixed;top:0;width:100%;z-index:100;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(24px) saturate(1.5);-webkit-backdrop-filter:blur(24px) saturate(1.5);background:rgba(250,250,248,.82);border-bottom:1px solid var(--border)}
-.nav-logo{font-family:'DM Serif Display',serif;font-size:1.5rem;color:var(--text);text-decoration:none;letter-spacing:-0.02em}
+nav{position:fixed;top:0;width:100%;z-index:100;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;backdrop-filter:blur(24px) saturate(1.5);-webkit-backdrop-filter:blur(24px) saturate(1.5);background:rgba(244,239,229,.86);border-bottom:1px solid var(--border)}
+.nav-logo{display:inline-flex;align-items:center;font-family:'Instrument Serif',serif;font-size:1.5rem;color:var(--text);text-decoration:none;letter-spacing:-0.02em}
 .nav-logo span{color:var(--gold);font-size:2rem;line-height:0}
 .nav-links{display:flex;gap:32px;list-style:none}
 .nav-links a{color:var(--text-2);text-decoration:none;font-size:.88rem;font-weight:500;transition:color .3s}
 .nav-links a:hover{color:var(--text)}
-.nav-cta{padding:10px 26px;background:var(--text);color:#fff;border:none;border-radius:100px;font-family:'Outfit',sans-serif;font-size:.88rem;font-weight:600;cursor:pointer;text-decoration:none;transition:all .3s}
+.nav-cta{padding:10px 26px;background:var(--text);color:#fff;border:none;border-radius:100px;font-family:'Inter',sans-serif;font-size:.88rem;font-weight:600;cursor:pointer;text-decoration:none;transition:all .3s}
 .nav-cta:hover{background:#333;transform:translateY(-1px);box-shadow:var(--shadow)}
 
 /* Page container */
@@ -51,7 +52,7 @@ nav{position:fixed;top:0;width:100%;z-index:100;padding:16px 40px;display:flex;a
 
 /* Header */
 .header{margin-bottom:48px;text-align:center}
-.header h1{font-family:'DM Serif Display',serif;font-size:clamp(28px,5vw,42px);font-weight:400;letter-spacing:-0.02em;line-height:1.1;margin-bottom:14px}
+.header h1{font-family:'Instrument Serif',serif;font-size:clamp(28px,5vw,42px);font-weight:400;letter-spacing:-0.02em;line-height:1.1;margin-bottom:14px}
 .header h1 .italic{font-size:clamp(28px,5vw,42px)}
 .header p{color:var(--text-2);font-size:16px;max-width:480px;margin:0 auto;line-height:1.6}
 
@@ -62,10 +63,10 @@ nav{position:fixed;top:0;width:100%;z-index:100;padding:16px 40px;display:flex;a
 /* Section cards */
 .section{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:28px;margin-bottom:16px;transition:border-color 0.2s;box-shadow:var(--shadow)}
 .section:focus-within{border-color:var(--gold)}
-.section-label{font-family:'DM Serif Display',serif;font-size:16px;font-weight:400;color:var(--text);margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.section-label{font-family:'Instrument Serif',serif;font-size:16px;font-weight:400;color:var(--text);margin-bottom:6px;display:flex;align-items:center;gap:8px}
 .section-label .req{color:var(--gold);font-family:'Instrument Serif',serif;font-style:italic;font-size:13px}
 .section-hint{font-size:13px;color:var(--text-2);margin-bottom:18px}
-.step-num{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:var(--gold-muted);border:1px solid rgba(192,139,45,0.25);border-radius:50%;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:var(--gold);flex-shrink:0}
+.step-num{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:var(--gold-muted);border:1px solid rgba(192,139,45,0.25);border-radius:50%;font-family:'Nunito',monospace;font-size:11px;font-weight:600;color:var(--gold);flex-shrink:0}
 
 /* Service cards */
 .service-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:10px}
@@ -74,12 +75,12 @@ nav{position:fixed;top:0;width:100%;z-index:100;padding:16px 40px;display:flex;a
 .service-card.active{border-color:var(--gold);background:var(--gold-muted)}
 .service-card.active .svc-name{color:var(--gold)}
 .svc-icon{font-size:20px;margin-bottom:8px;display:block}
-.svc-name{font-family:'Outfit',sans-serif;font-size:13px;font-weight:600;color:var(--text);margin-bottom:3px}
+.svc-name{font-family:'Inter',sans-serif;font-size:13px;font-weight:600;color:var(--text);margin-bottom:3px}
 .svc-desc{font-size:11.5px;color:var(--text-2);line-height:1.4}
 
 /* Pills */
 .pill-group{display:flex;flex-wrap:wrap;gap:8px}
-.pill{background:var(--bg-warm);border:1.5px solid var(--border);border-radius:100px;padding:8px 16px;font-family:'Outfit',sans-serif;font-size:13.5px;color:var(--text-2);cursor:pointer;transition:all 0.15s;user-select:none}
+.pill{background:var(--bg-warm);border:1.5px solid var(--border);border-radius:100px;padding:8px 16px;font-family:'Inter',sans-serif;font-size:13.5px;color:var(--text-2);cursor:pointer;transition:all 0.15s;user-select:none}
 .pill:hover{border-color:var(--border-hover);color:var(--text)}
 .pill.active{background:var(--gold-muted);border-color:var(--gold);color:var(--gold)}
 
@@ -93,7 +94,7 @@ nav{position:fixed;top:0;width:100%;z-index:100;padding:16px 40px;display:flex;a
 textarea,input[type="text"],input[type="email"],input[type="tel"]{
   width:100%;background:var(--bg-warm);border:1.5px solid var(--border);
   border-radius:var(--radius-sm);padding:12px 16px;color:var(--text);
-  font-family:'Outfit',sans-serif;font-size:14px;outline:none;
+  font-family:'Inter',sans-serif;font-size:14px;outline:none;
   transition:border-color 0.15s;
 }
 textarea{resize:vertical;min-height:96px;line-height:1.6}
@@ -121,7 +122,7 @@ textarea:focus,input:focus{border-color:var(--gold)}
 
 /* Submit */
 .submit-wrap{margin-top:32px;text-align:center}
-.btn-submit{background:var(--text);color:#fff;font-family:'Outfit',sans-serif;font-size:16px;font-weight:600;letter-spacing:-0.2px;border:none;border-radius:100px;padding:16px 48px;cursor:pointer;transition:background 0.15s,transform 0.1s,box-shadow 0.15s;box-shadow:var(--shadow-lg)}
+.btn-submit{background:var(--text);color:#fff;font-family:'Inter',sans-serif;font-size:16px;font-weight:600;letter-spacing:-0.2px;border:none;border-radius:100px;padding:16px 48px;cursor:pointer;transition:background 0.15s,transform 0.1s,box-shadow 0.15s;box-shadow:var(--shadow-lg)}
 .btn-submit:hover{background:#333;box-shadow:var(--shadow-lg);transform:translateY(-1px)}
 .btn-submit:active{transform:translateY(0)}
 .btn-submit:disabled{opacity:0.4;cursor:not-allowed;transform:none}
@@ -137,7 +138,7 @@ textarea:focus,input:focus{border-color:var(--gold)}
 /* Success */
 .success-state{display:none;text-align:center;padding:60px 24px}
 .success-icon{width:64px;height:64px;background:var(--green-bg);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 24px;font-size:28px}
-.success-state h2{font-family:'DM Serif Display',serif;font-size:28px;font-weight:400;letter-spacing:-0.02em;margin-bottom:10px}
+.success-state h2{font-family:'Instrument Serif',serif;font-size:28px;font-weight:400;letter-spacing:-0.02em;margin-bottom:10px}
 .success-state p{color:var(--text-2);max-width:420px;margin:0 auto;line-height:1.6}
 
 /* Footer — matches main site */
@@ -156,9 +157,9 @@ footer p{font-size:.75rem;color:var(--text-3)}
 .nav-toggle.open span:nth-child(3){transform:rotate(-45deg) translate(3.5px,-3.5px)}
 .mobile-menu{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(250,250,248,.98);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);z-index:99;flex-direction:column;align-items:center;justify-content:center;gap:0;opacity:0;transition:opacity .3s ease}
 .mobile-menu.open{display:flex;opacity:1}
-.mobile-menu a{font-family:'DM Serif Display',serif;font-size:28px;color:var(--text);text-decoration:none;padding:16px 0;letter-spacing:-.02em;transition:color .2s}
+.mobile-menu a{font-family:'Instrument Serif',serif;font-size:28px;color:var(--text);text-decoration:none;padding:16px 0;letter-spacing:-.02em;transition:color .2s}
 .mobile-menu a:hover{color:var(--gold)}
-.mobile-menu .mm-cta{margin-top:24px;padding:14px 32px;background:var(--text);color:#fff;border-radius:100px;font-family:'Outfit',sans-serif;font-size:15px;font-weight:600}
+.mobile-menu .mm-cta{margin-top:24px;padding:14px 32px;background:var(--text);color:#fff;border-radius:100px;font-family:'Inter',sans-serif;font-size:15px;font-weight:600}
 .mobile-menu .mm-close{position:absolute;top:18px;right:20px;background:none;border:none;font-size:28px;color:var(--text-3);cursor:pointer;padding:8px}
 
 /* Responsive */
@@ -188,7 +189,7 @@ footer p{font-size:.75rem;color:var(--text-3)}
 
 <!-- NAV — same as main site -->
 <nav>
-  <a href="/" class="nav-logo">Frankly<span>.</span></a>
+  <a href="/" class="nav-logo"><img src="/images/frank-logo-128.png?v=4" alt="Frank the dog, Frankly Financial logo" width="36" height="36" style="border-radius:50%;display:block;margin-right:10px">Frankly<span>.</span></a>
   <ul class="nav-links">
     <li><a href="/#features">Features</a></li>
     <li><a href="/#pricing">Pricing</a></li>
@@ -408,7 +409,7 @@ footer p{font-size:.75rem;color:var(--text-3)}
     <p>We got everything and we'll be in touch within 1 business day with a real quote &mdash; no fluff, no surprises.</p>
     <p style="margin-top:16px;font-size:13px;color:var(--text-3)">Questions in the meantime? Email <a href="mailto:ata@franklyfinancial.co" style="color:var(--gold);text-decoration:none;font-weight:500">ata@franklyfinancial.co</a></p>
     <div class="success-book" style="margin-top:40px;text-align:left">
-      <h3 style="font-family:'DM Serif Display',serif;font-size:21px;font-weight:400;text-align:center;margin-bottom:6px">Want to skip the back-and-forth?</h3>
+      <h3 style="font-family:'Instrument Serif',serif;font-size:21px;font-weight:400;text-align:center;margin-bottom:6px">Want to skip the back-and-forth?</h3>
       <p style="text-align:center;margin-bottom:18px">Grab a free 15-minute assessment with Ata right now — pick any time that works.</p>
       <iframe id="bookFrame" title="Book a free assessment" src="about:blank" style="width:100%;height:640px;border:1px solid var(--border,rgba(0,0,0,.08));border-radius:12px;background:#fff"></iframe>
     </div>
