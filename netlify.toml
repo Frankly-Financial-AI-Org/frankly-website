@@ -58,6 +58,12 @@
   to = "/termsofservice.html"
   status = 200
 
+# Client Terms of Service (linked from Stripe invoices and proposal emails)
+[[redirects]]
+  from = "/terms"
+  to = "/terms.html"
+  status = 200
+
 [[redirects]]
   from = "/termsofuse"
   to = "/termsofuse.html"
